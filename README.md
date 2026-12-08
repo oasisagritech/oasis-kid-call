@@ -58,7 +58,6 @@ The two primary recognition studies and a prior individual-ID experiment are sum
 ## Checkout and verification
 
 - [Virtual kidding pen](sim/README.md) runs the engine on synthetic pens of 4 to 40 kids: wrong suggestions grow with pen size, and a kid that was never enrolled is still named in about one call in three.
-
 - [Shared signal engine](website/products/kid-call/engine.js) implements framing, autocorrelation, spectral features, matching and abstention.
 - [Visitor lab](website/products/kid-call/app.js) and [operator notebook](website/products/kid-call/field.js) use the same engine.
 - [Integration checks and release sequence](integration/README.md) cover both the shared species index and the existing Worker. The proposed public paths were unoccupied when checked. Review the patches locally before any publication.
