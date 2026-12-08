@@ -1,0 +1,153 @@
+{
+  "note": "Synthetic tones through the unchanged Kid Call engine; not goats.",
+  "quiet": [
+    {
+      "kids": 4,
+      "queries": 40,
+      "unusable": 0,
+      "accepted": 34,
+      "correct": 34,
+      "strangerQueries": 20,
+      "strangerAccepted": 6,
+      "suggestedPct": 85,
+      "wrongPerHundredSuggestions": 0,
+      "strangerGivenAKidPct": 30
+    },
+    {
+      "kids": 10,
+      "queries": 100,
+      "unusable": 0,
+      "accepted": 78,
+      "correct": 78,
+      "strangerQueries": 20,
+      "strangerAccepted": 5,
+      "suggestedPct": 78,
+      "wrongPerHundredSuggestions": 0,
+      "strangerGivenAKidPct": 25
+    },
+    {
+      "kids": 20,
+      "queries": 200,
+      "unusable": 0,
+      "accepted": 162,
+      "correct": 153,
+      "strangerQueries": 40,
+      "strangerAccepted": 13,
+      "suggestedPct": 81,
+      "wrongPerHundredSuggestions": 5.6,
+      "strangerGivenAKidPct": 32.5
+    },
+    {
+      "kids": 40,
+      "queries": 400,
+      "unusable": 0,
+      "accepted": 267,
+      "correct": 235,
+      "strangerQueries": 80,
+      "strangerAccepted": 34,
+      "suggestedPct": 66.8,
+      "wrongPerHundredSuggestions": 12,
+      "strangerGivenAKidPct": 42.5
+    }
+  ],
+  "barn": [
+    {
+      "kids": 4,
+      "queries": 40,
+      "unusable": 0,
+      "accepted": 34,
+      "correct": 34,
+      "strangerQueries": 20,
+      "strangerAccepted": 5,
+      "suggestedPct": 85,
+      "wrongPerHundredSuggestions": 0,
+      "strangerGivenAKidPct": 25
+    },
+    {
+      "kids": 10,
+      "queries": 100,
+      "unusable": 0,
+      "accepted": 75,
+      "correct": 75,
+      "strangerQueries": 20,
+      "strangerAccepted": 5,
+      "suggestedPct": 75,
+      "wrongPerHundredSuggestions": 0,
+      "strangerGivenAKidPct": 25
+    },
+    {
+      "kids": 20,
+      "queries": 200,
+      "unusable": 0,
+      "accepted": 159,
+      "correct": 151,
+      "strangerQueries": 40,
+      "strangerAccepted": 13,
+      "suggestedPct": 79.5,
+      "wrongPerHundredSuggestions": 5,
+      "strangerGivenAKidPct": 32.5
+    },
+    {
+      "kids": 40,
+      "queries": 400,
+      "unusable": 0,
+      "accepted": 270,
+      "correct": 242,
+      "strangerQueries": 80,
+      "strangerAccepted": 37,
+      "suggestedPct": 67.5,
+      "wrongPerHundredSuggestions": 10.4,
+      "strangerGivenAKidPct": 46.3
+    }
+  ],
+  "noisy": [
+    {
+      "kids": 4,
+      "queries": 40,
+      "unusable": 1,
+      "accepted": 33,
+      "correct": 33,
+      "strangerQueries": 20,
+      "strangerAccepted": 6,
+      "suggestedPct": 82.5,
+      "wrongPerHundredSuggestions": 0,
+      "strangerGivenAKidPct": 30
+    },
+    {
+      "kids": 10,
+      "queries": 100,
+      "unusable": 2,
+      "accepted": 73,
+      "correct": 73,
+      "strangerQueries": 20,
+      "strangerAccepted": 6,
+      "suggestedPct": 73,
+      "wrongPerHundredSuggestions": 0,
+      "strangerGivenAKidPct": 30
+    },
+    {
+      "kids": 20,
+      "queries": 200,
+      "unusable": 14,
+      "accepted": 151,
+      "correct": 141,
+      "strangerQueries": 40,
+      "strangerAccepted": 12,
+      "suggestedPct": 75.5,
+      "wrongPerHundredSuggestions": 6.6,
+      "strangerGivenAKidPct": 30
+    },
+    {
+      "kids": 40,
+      "queries": 400,
+      "unusable": 38,
+      "accepted": 239,
+      "correct": 210,
+      "strangerQueries": 80,
+      "strangerAccepted": 34,
+      "suggestedPct": 59.8,
+      "wrongPerHundredSuggestions": 12.1,
+      "strangerGivenAKidPct": 42.5
+    }
+  ]
+}
