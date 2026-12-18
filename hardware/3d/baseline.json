@@ -1,0 +1,32 @@
+{
+  "cradle": {
+    "volume": 22149.1,
+    "bed_area": 1296.0,
+    "overhang": 56.2,
+    "size": [
+      86.0,
+      18.0,
+      40.0
+    ]
+  },
+  "post-clamp": {
+    "volume": 37216.8,
+    "bed_area": 1585.5,
+    "overhang": 194.4,
+    "size": [
+      66.0,
+      50.0,
+      24.0
+    ]
+  },
+  "hood": {
+    "volume": 31410.2,
+    "bed_area": 160.0,
+    "overhang": 5307.0,
+    "size": [
+      108.0,
+      50.0,
+      40.0
+    ]
+  }
+}
