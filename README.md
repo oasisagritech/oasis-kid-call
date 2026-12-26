@@ -76,6 +76,12 @@ python scripts/package.py ../oasis-kid-call.zip
 
 The static product Worker is configured in [wrangler.json](wrangler.json). From the repository root, an authorized publisher can run `npx wrangler deploy`. All paths for the public product work relative to `website/products/kid-call/`.
 
+## Cite
+
+Haddad H. (2026). Kid Call v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847336
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).
