@@ -78,10 +78,10 @@ module post_clamp_final() {
   }
 }
 
-if (part == "cradle") cradle();
-if (part == "post-clamp") post_clamp_final();
-if (part == "hood") hood();
-if (part == "all") {
+mat_scale() if (part == "cradle") cradle();
+mat_scale() if (part == "post-clamp") post_clamp_final();
+mat_scale() if (part == "hood") hood();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) cradle();
   translate([140, 40, 0]) post_clamp_final();
   translate([0, 60, 0]) hood();
