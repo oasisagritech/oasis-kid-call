@@ -26,7 +26,7 @@ never in this repo. Design: `docs/superpowers/specs/2026-12-02-first-farm-visit-
   Cloudflare Worker `oasis-kid-call` (`wrangler.json`, routes `/products/kid-call*` on apex and www).
   Deploy = `npx wrangler deploy` from the repo root. Ask Hicham first.
 - The **homepage card** for Kid Call is not here: it comes from the Drumline overlay Worker
-  (`C:\Users\hadda\code\oasis-drumline\website\worker\src\index.js`, `KID_CALL` and `KID_VISUAL`),
+  (`oasis-drumline\website\worker\src\index.js`, `KID_CALL` and `KID_VISUAL`),
   which adds Kid Call to `/data/products.json` and its picture to `/assets/js/home.js`.
   Changing the card text means editing and deploying the Drumline Worker, not this repo.
 - Line endings: the live files match the repo exactly once Windows CRLF vs LF is ignored
@@ -57,10 +57,10 @@ Never commit partner audio, private exports, consent records or farm records (`p
 
 | What | Where |
 |---|---|
-| This repo on this PC | `C:\Users\hadda\code\oasis-kid-call` (nightly Drive copy via `C:\Users\hadda\code\backup_to_drive.py`) |
-| Homepage card overlay | `C:\Users\hadda\code\oasis-drumline\website\worker` (Worker `oasis-drumline`) |
-| Main site source | `C:\Users\hadda\code\oasisagritech-site`, Worker `oasis-agritech-project-catalog` |
-| Other products | oasis-chicken-sounds-monitoring, oasis-fish-monitoring, ptadsp-observation-tools, oasis-drumline, oasis-camel-curd-optics, oasis-wool-ridge, oasis-hatch-listener, oasis-pivoteye (folder `pivoteye`), all under `C:\Users\hadda\code\` |
+| This repo on this PC | `oasis-kid-call` (nightly Drive copy via `backup_to_drive.py`) |
+| Homepage card overlay | `oasis-drumline\website\worker` (Worker `oasis-drumline`) |
+| Main site source | `oasisagritech-site`, Worker `oasis-agritech-project-catalog` |
+| Other products | oasis-chicken-sounds-monitoring, oasis-fish-monitoring, ptadsp-observation-tools, oasis-drumline, oasis-camel-curd-optics, oasis-wool-ridge, oasis-hatch-listener, oasis-pivoteye (folder `pivoteye`), all in the same code folder |
 
 Cloud "project threads" on claude.ai may open pull requests from `claude/project-thread-*`
 branches. Check open PRs before changing the same files.
