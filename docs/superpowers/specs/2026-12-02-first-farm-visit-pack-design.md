@@ -93,7 +93,7 @@ fourth link, **First visit**, placed first. Sections:
    not in the visible column, so the answer stays hidden until after the notebook guesses.
 6. **After the visit, on the laptop.** Numbered steps:
    - Copy recordings into a private folder **outside** the code folder:
-     `C:\Users\hadda\Documents\kid-call-visits\visit-1\`. (The code folder is copied to Google
+     `Documents\kid-call-visits\visit-1\`. (The code folder is copied to Google
      Drive every night; this keeps farm audio out of that copy and out of GitHub.)
    - Start the notebook: `node scripts/serve.cjs`, open http://127.0.0.1:8765/products/kid-call/,
      go to the field notebook.

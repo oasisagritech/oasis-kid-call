@@ -15,7 +15,7 @@
 - No build step, no new libraries or fonts; no change to `engine.js`, `field.js`, `app.js`, `session-report.cjs`.
 - Kit nav on every kit page, in order: `visit.html` "First visit", `index.html` "Field kit", `protocol.html` "Protocol", `cards.html` "Trial cards".
 - Recording limit stated on the page: under 3 minutes, at most 180 seconds and 20 MiB per file.
-- Private data folder named on the page: `C:\Users\hadda\Documents\kid-call-visits\visit-1\` (shown generically as `Documents\kid-call-visits\visit-1`).
+- Private data folder named on the page: `Documents\kid-call-visits\visit-1\` (shown generically as `Documents\kid-call-visits\visit-1`).
 - Farm letter: no payment, no free equipment promised. Arabic section `lang="ar" dir="rtl"`.
 - Commits on branch `first-farm-visit`, email `227237375+oasisagritech@users.noreply.github.com`. No push or deploy without Hicham.
 
