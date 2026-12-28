@@ -1,0 +1,60 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "Kid Call"
+repo = "https://github.com/oasisagritech/oasis-kid-call"
+version = "0.1.0"
+release = "https://doi.org/10.5281/zenodo.24847336"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A phone compares a newborn goat's bleat with enrolled calls. A handler checks a candidate and follows an independently verified record to its dam. The listening lab uses synthetic tones. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.24847336"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+manufacturing-instructions = "hardware/3d/README.md"
+source = ["hardware/3d/kid-call.scad", "hardware/3d/oasis_lib.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the Kid Call design"
+
+[[part]]
+name = "cradle"
+tsdc = "3DP"
+export = ["hardware/3d/stl/cradle.stl"]
+[part.outer-dimensions]
+width = 86.0
+depth = 18.0
+height = 40.0
+
+[[part]]
+name = "hood"
+tsdc = "3DP"
+export = ["hardware/3d/stl/hood.stl"]
+[part.outer-dimensions]
+width = 108.0
+depth = 50.0
+height = 40.0
+
+[[part]]
+name = "post clamp"
+tsdc = "3DP"
+export = ["hardware/3d/stl/post-clamp.stl"]
+[part.outer-dimensions]
+width = 66.0
+depth = 50.0
+height = 24.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.24847336"
+installation-guide = "README.md"
