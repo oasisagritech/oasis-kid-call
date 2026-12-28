@@ -1,0 +1,9 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+Phone study kit,P1,Phone you already own,"Offline recorder that saves locally and keeps the original file; mono PCM WAV at 44.1 or 48 kHz when available. A handheld recorder with exportable audio can stand in",1,0,0,Already owned
+Phone study kit,D1,Paper cards and pencil,"Call log and trial cards from cards.pdf in website/products/kid-call/kit/, a clock with seconds, and the farm's existing tag or birth register",1,0,1,Print locally
+Printed mount,H1,Phone cradle,"hardware/3d/stl/cradle.stl, 86 x 18 x 40 mm; PLA+ for bench only, ASA or PETG for the pen",1,,,3D print
+Printed mount,H2,Rain hood,"hardware/3d/stl/hood.stl, 108 x 50 x 40 mm",1,,,3D print
+Printed mount,H3,Post clamp,"hardware/3d/stl/post-clamp.stl, 66 x 50 x 24 mm; clamps to a 40 mm post",1,,,3D print
+Printed mount,F1,M4 x 16 screw and M4 nut,Clamp screw with a captive nut in the post clamp,1,,,Any hardware shop
+Optional microphone,M1,Directional USB microphone with windscreen,"Class-compliant cardioid or short shotgun that works with the phone's USB audio input and power budget; borrow one first",1,,,Borrow or local electronics shop
+Optional microphone,C1,Short data cable and adapter,"Data-capable cable, adapter if needed, grip or clip and a soft cable tie; keep the phone microphone, vents and connector clear",1,,,Local phone-accessory shop
