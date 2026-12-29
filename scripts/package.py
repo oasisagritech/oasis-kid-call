@@ -19,7 +19,7 @@ if __name__ == "__main__":
         target = Path(sys.argv[1]).resolve()
         if ROOT in target.parents:
             raise SystemExit("Choose an archive path outside the checkout.")
-        files = [p for sub in ("examples","integration","scripts","tests","website") for p in (ROOT/sub).rglob("*") if p.is_file() and "__pycache__" not in p.parts]
-        files += [ROOT/"README.md",ROOT/".gitignore",ROOT/"wrangler.json",ROOT/".gitattributes"]
+        files = [p for sub in ("examples","scripts","tests","website") for p in (ROOT/sub).rglob("*") if p.is_file() and "__pycache__" not in p.parts]
+        files += [ROOT/"README.md",ROOT/".gitignore",ROOT/".gitattributes"]
         archive(target, [("oasis-kid-call/"+p.relative_to(ROOT).as_posix(),p) for p in files])
 

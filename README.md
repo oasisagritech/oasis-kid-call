@@ -1,5 +1,7 @@
 # Oasis Agritech · Kid Call
 
+**Prototype (TRL 2)** · field study pending. This is the stage shown on [oasisagritech.org](https://oasisagritech.org/products/kid-call/).
+
 Kid Call is a phone-based research instrument for a naturally occurring separation in a kidding pen. It compares a short call with an enrolled gallery. After the handler independently identifies the kid, the notebook can retrieve its recorded dam link. The field question is whether this sequence shortens time to a correctly verified reunion.
 
 **Status, December 1, 2026.** Research prototype with a synthetic bench evaluation and zero field animals. Microphone range, USB routing on a physical phone and reunion benefit require field testing. [Product page](https://oasisagritech.org/products/kid-call/)
@@ -60,7 +62,6 @@ The two primary recognition studies and a prior individual-ID experiment are sum
 - [Virtual kidding pen](sim/README.md) runs the engine on synthetic pens of 4 to 40 kids: wrong suggestions grow with pen size, and a kid that was never enrolled is still named in about one call in three.
 - [Shared signal engine](website/products/kid-call/engine.js) implements framing, autocorrelation, spectral features, matching and abstention.
 - [Visitor lab](website/products/kid-call/app.js) and [operator notebook](website/products/kid-call/field.js) use the same engine.
-- [Integration checks and release sequence](integration/README.md) cover both the shared species index and the existing Worker. The proposed public paths were unoccupied when checked. Review the patches locally before any publication.
 - [Browser workflow test](tests/browser.cjs) launches a temporary headless Chromium profile and a temporary loopback server. It exercises the file-input path with synthetic WAVs, correction, deletion, duplicate rejection, local persistence, lookup, independent confirmation, export and download contents. It checks mobile and desktop widths and the local page links. Its camera and microphone use is zero. Windows Edge is the default. Set the `BROWSER` environment variable to another Chromium executable when needed.
 
 ```powershell
@@ -74,11 +75,10 @@ node scripts/demo.cjs --write
 python scripts/package.py ../oasis-kid-call.zip
 ```
 
-The static product Worker is configured in [wrangler.json](wrangler.json). From the repository root, an authorized publisher can run `npx wrangler deploy`. All paths for the public product work relative to `website/products/kid-call/`.
 
 ## Cite
 
-Haddad H. (2026). Kid Call v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847336
+Haddad H. (2026). Kid Call v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847336
 
 This DOI always resolves to the latest archived version.
 
